@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ES6 Features Example</title>
+</head>
+<body>
+  <script>
+    // Rewrite code with let and const. 
+    const name = "Mani";
+    let age = 23;
+    age = 24;
+
+    // Use template literals with variables.
+    console.log(`My name is ${name} and I am ${age} years old.`);
+
+    // Create a function with default parameter values. 
+    function greet(user = "Guest", message = "Welcome!") {
+      console.log(`${message}, ${user}!`);
+    }
+    greet();
+    greet("Kumar", "Hello");
+
+    // Extract values from an array using destructuring. 
+    const numbers = [10, 20, 30];
+    const [a, b, c] = numbers;
+    console.log(`Array values: a=${a}, b=${b}, c=${c}`);
+
+    // Copy an array using spread operator. 
+    const newNumbers = [...numbers, 40, 50];
+    console.log("Copied Array using spread:", newNumbers);
+
+    // Write a function using rest operator. 
+      function showNumbers(...nums) {
+      console.log("Numbers are:", nums);
+    }
+     showNumbers(10, 20);
+
+    // Write concise arrow functions. 
+    const add = (x, y) => x + y;
+    console.log("Add 4 + 6:", add(4, 6));
+
+    // Create a simple class with constructor and method. 
+    class Person {
+      constructor(name, age) {
+        this.name = name;
+        this.age = age;
+      }
+      greet() {
+        console.log(`Hello, I'm ${this.name} and I'm ${this.age} years old.`);
+      }
+    }
+    const person1 = new Person("mk", 22);
+    person1.greet();
+  </script>
+</body>
+</html>
